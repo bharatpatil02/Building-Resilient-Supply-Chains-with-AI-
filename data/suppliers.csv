@@ -1,0 +1,4 @@
+supplier_id,supplier_name,location,reliability
+S1,Supplier Mumbai,Mumbai,0.90
+S2,Supplier Chennai,Chennai,0.85
+S3,Supplier Dubai,Dubai,0.80

@@ -1,0 +1,6 @@
+route_id,source,destination,cost,time_days,reliability
+R1,Mumbai,Delhi,500,3,0.90
+R2,Chennai,Delhi,600,4,0.85
+R3,Dubai,Delhi,700,5,0.80
+R4,Mumbai,Chennai,300,2,0.88
+R5,Chennai,Dubai,450,3,0.82
